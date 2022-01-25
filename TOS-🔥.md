@@ -1,4 +1,4 @@
-# Terms of Service (“TOS”) 
+# Terms of Service (“TOS”) 🔥
 
 ## Contact
 
