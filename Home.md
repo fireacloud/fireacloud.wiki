@@ -1,3 +1,3 @@
 Welcome to the fireacloud wiki!
 
-# On the web at: 🔥firea.cloud | 🔥fireai.one
+# **🔥Fire A Cloud, LLC** is on the web at **[🔥firea.cloud](https://firea.cloud)** 
